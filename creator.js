@@ -12,7 +12,7 @@
     const fields=['brand','email','product','format','usage','deadline','notes'];
     const body=fields.map(name=>name+': '+String(data.get(name)||'').trim()).join('\n');
     const link=document.getElementById('draft-link'),status=document.getElementById('form-status'),tr=document.documentElement.lang==='tr';
-    link.href='mailto:info@vibecodingturkey.com?subject='+encodeURIComponent('Tech UGC brief - '+String(data.get('brand')))+'&body='+encodeURIComponent(body);
+    link.href='mailto:info@vibecodingturkey.com?subject='+encodeURIComponent('Brand partnership brief - '+String(data.get('brand')))+'&body='+encodeURIComponent(body);
     // Fallback: the visitor's own email app, with the answers already written.
     const draft=()=>{
       link.hidden=false;

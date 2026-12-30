@@ -15,7 +15,7 @@ for(const page of pages){const html=readFileSync(new URL(page,out),'utf8');
  for(const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g))JSON.parse(m[1]);
 }
 // Retired offers, unevidenced sponsors, undated "12K+" style figures and superlatives must not reach the public output.
-const retired=/Custom quote|Retainer|per slide|\$200|custom per project|FreeBuff|\b\d+(?:[.,]\d+)?K\+|best UGC creator|AI Search Visibility Architect|designs every video for conversion|slayt başı/i;
+const retired=/\$\d{3}\b|\bUSD\b|Rate_Card|Custom quote|Retainer|per slide|\$200|custom per project|FreeBuff|\b\d+(?:[.,]\d+)?K\+|best UGC creator|AI Search Visibility Architect|designs every video for conversion|slayt başı/i;
 for(const name of published.filter(name=>/\.(html|css|js|txt|md|json|xml)$/.test(name))){
  const hit=readFileSync(join(dir,name),'utf8').match(retired);
  assert(!hit,name+' contains retired or unverifiable wording: '+hit?.[0]);

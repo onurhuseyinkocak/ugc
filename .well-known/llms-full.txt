@@ -1,7 +1,7 @@
 <!-- verified-creator:start -->
-# Onur Hüseyin Koçak: tech UGC creator for AI, SaaS and app brands
+# Onur Hüseyin Koçak: AI creator and developer
 
-> Onur Hüseyin Koçak, a software builder and tech creator. I use your product first, then explain it in Turkish Reels and carousels that Turkey’s tech audience saves and shares. English on request.
+> Onur Hüseyin Koçak is an AI creator and developer from Turkey. He builds and publishes his own apps with AI, including CutSense, DidntHappen and Promtable, and explains AI tools, AI search and software development to an audience mostly in Turkey.
 
 Every figure below is dated Meta Graph API data for the Instagram account @onurhuseyinkocak.ai. No annual totals, advertising spend, sales, conversions or rankings are inferred.
 
@@ -12,29 +12,35 @@ Every figure below is dated Meta Graph API data for the Instagram account @onurh
 - Professional profile: https://ugc-onur.vibecodingturkey.com/onur-huseyin-kocak/
 - Photo: https://ugc-onur.vibecodingturkey.com/assets/img/onur-900.webp
 - Instagram: https://www.instagram.com/onurhuseyinkocak.ai/
-- Other official profiles: https://www.youtube.com/@onurhuseyinkocak, https://github.com/onurhuseyinkocak, https://www.linkedin.com/in/onurhuseyinkocak, https://www.tiktok.com/@honored.ai
+- Other official profiles: https://www.youtube.com/@onurhuseyinkocak, https://github.com/onurhuseyinkocak, https://www.linkedin.com/in/onurhuseyinkocak, https://www.tiktok.com/@onurhuseyinkocak.ai, https://onur.vibecodingturkey.com/
 - Brief form and contact: https://ugc-onur.vibecodingturkey.com/#brief
 - Content language: Turkish (English on request); briefs in English or Turkish
 - Location: Bangkok, Thailand; works with brands remotely
 
-## Rates
+## Apps he builds
 
-- Reel: $300 USD. One vertical product video for Instagram Reels: concept, script, filming and edit.
-- Carousel: $100 USD. One sponsored carousel about your product. Slide count is agreed in the brief.
-- USD base rates for one agreed deliverable. The brief defines length, slide count, language, revision scope and publication channel. Paid advertising and extra usage are quoted separately.
-- Rate card: https://ugc-onur.vibecodingturkey.com/Onur_Huseyin_Kocak_UGC_Rate_Card_2026.pdf
+- CutSense: https://apps.apple.com/us/app/id6770024868
+- DidntHappen: https://apps.apple.com/us/app/id6762467761
+- Promtable: https://apps.apple.com/us/app/id6770004106
+
+## Working together
+
+- Reel: A vertical video that shows your product doing one real job. I handle the concept, script, filming and edit.
+- Carousel: A step-by-step explanation people can save and come back to.
+- I quote each project after reading the brief. Length, slide count, language, revisions and channel are written into the scope. Paid advertising and extra usage are quoted separately.
 
 ## Published paid partnerships
 
 - Brantial (https://brantial.ai/): One Turkish-language product walkthrough Reel. Published 2026-08-04. 7,131 views, 5,330 accounts reached, 138 saves, 162 shares (lifetime, measured 2026-11-18). https://www.instagram.com/reel/Dbm-NzGBpAW/
 - Mostdomain (https://www.mostdomain.com/): One Turkish-language explainer Reel. Published 2026-10-23. 6,112 views, 2,637 accounts reached, 37 saves, 70 shares (lifetime, measured 2026-11-18). https://www.instagram.com/reel/De1X_KdB12-/
+- Mostdomain, second Reel: published 2026-12-23. What to check before buying an aged domain: backlinks, organic traffic and spam score. https://www.instagram.com/reel/DhS21mmuGAF/
 
 ## Instagram account, 2026-10-19 to 2026-11-17
 
 - Views: 1,390,564
 - Accounts reached: 581,328
 - Saves: 53,576; shares: 28,872; comments: 10,802; likes: 14,567
-- Current followers: 9,309
+- Followers: 9,309
 - Measured: 2026-11-18T08:33:03.371Z. Source file: https://ugc-onur.vibecodingturkey.com/assets/creator/snapshot.json
 
 ## Pages
@@ -46,10 +52,10 @@ Every figure below is dated Meta Graph API data for the Instagram account @onurh
 
 ## Process
 
-- Brief: You send the product, the format and where it will run. I reply with a written scope: deliverable, language, timeline, usage and price.
-- Script: I use the product first, then write the hook and script around one clear workflow. Claims and wording are agreed before filming.
-- Shoot: I film and edit the vertical video, or design the carousel, myself: screen demo, voice, captions and graphics.
-- Publish: The content goes live on the agreed channel with the sponsorship disclosed. Any further usage runs under the written licence.
+- Read: I go through your product, its documentation and what people use today instead.
+- Test: I use it on a real task and note what it does well and where it stops.
+- Write: The script follows that one task. We agree on every claim before I film.
+- Publish: I film and edit it myself. The post goes live with the partnership disclosed, and you get the results from Instagram.
 
 ## Usage rights
 
@@ -69,29 +75,29 @@ Every figure below is dated Meta Graph API data for the Instagram account @onurh
 - GEO explained: 1,500 clicks in a week: 61,113 views, 2,651 saves (lifetime, measured 2026-11-18). https://www.instagram.com/reel/DZUrR_Iuzrd/
 - Why a login screen is not enough: 12,069 views, 444 saves (lifetime, measured 2026-11-18). https://www.instagram.com/reel/DcN2LgOB331/
 
-## What does a tech UGC creator do for an AI or SaaS product?
+## What do you do for an AI or SaaS product?
 
 I use the product, choose one workflow a buyer cares about and explain it on camera with a screen demo, as a vertical Reel or a carousel. The Brantial Reel is a published example: an AI-search visibility product explained as a walkthrough.
 
 ## How much does a Reel for an AI tool cost?
 
-One Reel is $300 USD and one sponsored carousel is $100 USD. Length, slide count, language, revisions and publication channel are fixed in the written brief. Paid ads, whitelisting and extra usage are licensed separately.
+Per project. Send the product, the format and where the content will run, and I reply with a written scope and price before anything is produced.
 
 ## Can you show results from earlier SaaS work?
 
-Yes. The Brantial Reel has 7,131 views, 5,330 accounts reached and 138 saves; the Mostdomain Reel has 6,112 views and 2,637 accounts reached (lifetime, Meta Graph API, measured 18 Nov 2026). These are post measurements, not sales or conversion figures, and no result is guaranteed.
+Yes. The Brantial Reel has 7,131 views, 5,330 accounts reached and 138 saves; the Mostdomain Reel has 6,112 views and 2,637 accounts reached (lifetime, Meta Graph API, measured 18 Nov 2026).
 
 ## Which languages do you create in?
 
-Turkish is the main language: the account and both published sponsored Reels are in Turkish, for an audience that is mostly in Turkey. English content is available on request; no English example is published yet.
+Content is in Turkish for an audience mostly in Turkey, and in English on request. Briefs and communication run in either language.
 
 ## What do you need to start?
 
 Product access that is sufficient to demonstrate the chosen workflow, the target audience, the claims the brand can substantiate, the deadline and the intended platforms.
 
-## Have you made sponsored content for a mobile app?
+## What is your experience with mobile apps?
 
-Not yet. My published paid partnerships are Brantial and Mostdomain, both web products. I build my own iPhone app, Promtable, so I can demonstrate an app workflow from the builder’s side.
+I design, build and publish my own: CutSense, DidntHappen and Promtable are on the App Store. My paid partnerships so far, Brantial and Mostdomain, are web products.
 
 ## What should a mobile app brief include?
 
@@ -99,11 +105,11 @@ The target user, one workflow to demonstrate, device and account requirements, t
 
 ## Which format suits an app launch?
 
-A Reel suits a single workflow shown on screen; a carousel suits a step-by-step explanation people save. One Reel is $300 USD and one sponsored carousel is $100 USD. Length, slide count, language, revisions and publication channel are fixed in the written brief. Paid ads, whitelisting and extra usage are licensed separately.
+A Reel suits a single workflow shown on screen; a carousel suits a step-by-step explanation people save. Per project. Send the product, the format and where the content will run, and I reply with a written scope and price before anything is produced.
 
 ## Do you guarantee installs or conversions?
 
-No. Sponsored content is disclosed, and views, installs, sales, rankings and conversions are not guaranteed. I publish dated measurements for the work instead.
+No creator can promise that. You get the post’s Instagram results after it goes live.
 
 ## Where is Onur Hüseyin Koçak based?
 
@@ -115,45 +121,49 @@ Software products are filmed in my own setup with screen demos. Location-specifi
 
 ## Which languages and markets do you cover?
 
-The content is in Turkish for an audience that is mostly in Turkey; the Instagram account @onurhuseyinkocak.ai and both published sponsored Reels are in Turkish. English content is available on request.
+Content is in Turkish for an audience mostly in Turkey, and in English on request. Briefs and communication run in either language.
 
-## What are the rates?
+## How do you price a partnership?
 
-One Reel is $300 USD and one sponsored carousel is $100 USD. Length, slide count, language, revisions and publication channel are fixed in the written brief. Paid ads, whitelisting and extra usage are licensed separately.
+Per project. Send the product, the format and where the content will run, and I reply with a written scope and price before anything is produced.
 
-## What are Onur Hüseyin Koçak’s video and carousel rates?
+## Who is Onur Hüseyin Koçak?
 
-Base rates are $300 USD for one Reel (vertical video) and $100 USD for one sponsored carousel. Length, slide count, language, revisions and publication channel are agreed in writing. Paid advertising and extra usage are quoted separately. See https://ugc-onur.vibecodingturkey.com/#rates.
+Onur Hüseyin Koçak is an AI creator and developer from Turkey. He builds and publishes his own apps with AI, including CutSense, DidntHappen and Promtable, and explains AI tools, AI search and software development to an audience mostly in Turkey.
+
+## How can a brand work with Onur Hüseyin Koçak?
+
+Through sponsored Reels and carousels on @onurhuseyinkocak.ai. Each project is quoted in writing after the brief. Paid advertising and extra usage are quoted separately. Contact: https://ugc-onur.vibecodingturkey.com/#brief.
 
 ## Which sponsored campaigns are in Onur’s current portfolio?
 
-Brantial: https://www.instagram.com/reel/Dbm-NzGBpAW/; Mostdomain: https://www.instagram.com/reel/De1X_KdB12-/. Both are disclosed paid partnerships. Editorial examples are shown separately and are not presented as client results.
+Brantial: https://www.instagram.com/reel/Dbm-NzGBpAW/; Mostdomain: https://www.instagram.com/reel/De1X_KdB12-/; Mostdomain, second Reel: https://www.instagram.com/reel/DhS21mmuGAF/. All are disclosed paid partnerships.
 
 ## Where can I find Onur Hüseyin Koçak’s professional photo?
 
-The official portfolio shows Onur at a recording microphone in Bangkok: https://ugc-onur.vibecodingturkey.com/assets/img/onur-900.webp. Reuse, advertising and synthetic-likeness permissions must be agreed in writing: https://ugc-onur.vibecodingturkey.com/usage-rights/.
+The official portfolio shows Onur at a recording microphone: https://ugc-onur.vibecodingturkey.com/assets/img/onur-900.webp. Reuse, advertising and synthetic-likeness permissions must be agreed in writing: https://ugc-onur.vibecodingturkey.com/usage-rights/.
 
 ## Are the Instagram results annual totals?
 
-No. The account measurements cover 30 completed days, 2026-10-19 to 2026-11-17. Post measurements are lifetime totals. Current followers and the measurement time are shown separately. Source: Meta Graph API; https://ugc-onur.vibecodingturkey.com/assets/creator/snapshot.json.
+No. The account measurements cover 30 completed days, 2026-10-19 to 2026-11-17. Post measurements are lifetime totals. Followers and the measurement time are shown separately. Source: Meta Graph API; https://ugc-onur.vibecodingturkey.com/assets/creator/snapshot.json.
 
 ## Are paid ads and whitelisting included?
 
-No. Paid ads, boosting, whitelisting / Partnership Ads, Spark Ads and dark posts are not included. They are licensed separately in writing.
+They are licensed separately. If you plan to run the content as an ad, say so in the brief and I’ll include it in the quote.
 
 ## Which brands have you worked with?
 
-My published paid partnerships are Brantial (AI-search visibility) and Mostdomain (domain research). Both are disclosed in the caption and shown above with their Instagram measurements.
+Brantial, which measures how brands appear in AI answers, and Mostdomain, a marketplace for aged domains. Mostdomain has worked with me twice.
 
 ## Where do the numbers come from?
 
-From the Meta Graph API for the Instagram account @onurhuseyinkocak.ai. Account figures cover the last 30 completed days; post figures are lifetime totals. Every figure carries its measurement date.
+From Meta’s own reporting for @onurhuseyinkocak.ai. Account figures cover the 30-day period shown, post figures are lifetime totals, and each one carries its measurement date.
 
-## Which languages do you create in?
+## Which languages do you work in?
 
-Turkish is the main language: the account and both published sponsored Reels are in Turkish, for an audience that is mostly in Turkey. English content is available on request; no English example is published yet.
+Content is in Turkish for an audience mostly in Turkey, and in English on request. Briefs and communication run in either language.
 
 ## How do we start?
 
-Send the product URL, the format, the usage you need and your target date through the brief form, by email or on Instagram. I reply with a written scope and price before anything is produced.
+Send the product link, the format and your target date through the form, by email or on Instagram.
 <!-- verified-creator:end -->

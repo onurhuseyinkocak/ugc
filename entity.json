@@ -12,15 +12,15 @@
       ],
       "url": "https://ugc-onur.vibecodingturkey.com/onur-huseyin-kocak/",
       "jobTitle": [
-        "Tech UGC Creator",
+        "AI Creator",
         "Software Developer"
       ],
-      "description": "Onur Hüseyin Koçak, a software builder and tech creator. I use your product first, then explain it in Turkish Reels and carousels that Turkey’s tech audience saves and shares. English on request.",
+      "description": "Onur Hüseyin Koçak is an AI creator and developer from Turkey. He builds and publishes his own apps with AI, including CutSense, DidntHappen and Promtable, and explains AI tools, AI search and software development to an audience mostly in Turkey.",
       "image": {
         "@type": "ImageObject",
         "@id": "https://ugc-onur.vibecodingturkey.com/#portrait",
         "contentUrl": "https://ugc-onur.vibecodingturkey.com/assets/img/onur-900.webp",
-        "caption": "Onur Hüseyin Koçak, tech creator and software developer, at a recording microphone.",
+        "caption": "Onur Hüseyin Koçak, AI creator and developer, at a recording microphone.",
         "representativeOfPage": true,
         "license": "https://ugc-onur.vibecodingturkey.com/usage-rights/",
         "acquireLicensePage": "https://ugc-onur.vibecodingturkey.com/#brief",
@@ -31,12 +31,13 @@
         "en"
       ],
       "knowsAbout": [
-        "Tech UGC",
+        "Artificial intelligence",
         "AI tools",
+        "AI search",
+        "Generative engine optimization",
+        "AI-assisted software development",
+        "iOS app development",
         "SaaS",
-        "Mobile apps",
-        "Instagram Reels",
-        "Instagram carousels",
         "Vibe coding"
       ],
       "homeLocation": {
@@ -48,7 +49,8 @@
         "https://www.youtube.com/@onurhuseyinkocak",
         "https://github.com/onurhuseyinkocak",
         "https://www.linkedin.com/in/onurhuseyinkocak",
-        "https://www.tiktok.com/@honored.ai"
+        "https://www.tiktok.com/@onurhuseyinkocak.ai",
+        "https://onur.vibecodingturkey.com/"
       ],
       "worksFor": {
         "@type": "Organization",
@@ -70,7 +72,7 @@
       "@type": "WebSite",
       "@id": "https://ugc-onur.vibecodingturkey.com/#website",
       "url": "https://ugc-onur.vibecodingturkey.com/",
-      "name": "Onur Hüseyin Koçak, tech UGC portfolio",
+      "name": "Onur Hüseyin Koçak, brand partnerships",
       "inLanguage": [
         "en",
         "tr"

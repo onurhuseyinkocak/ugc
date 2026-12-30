@@ -16,7 +16,7 @@ button,a,input,select,textarea,summary{-webkit-tap-highlight-color:transparent;t
 .wrap{width:min(100% - var(--gutter)*2,1240px);margin-inline:auto}
 .skip{position:absolute;left:16px;top:-100px;z-index:30;padding:12px 16px;background:var(--ink);color:var(--bg);border-radius:var(--r-s)}.skip:focus{top:12px}
 
-h1,h2,.rate h3,.steps h3,.lead-metric>strong,.rate-price span,.rank-views,.case-metrics dd,.metrics dd,.proof-stats dd{font-family:var(--display);font-stretch:68%;font-weight:800;line-height:.94;letter-spacing:-.005em;font-variant-numeric:tabular-nums lining-nums}
+h1,h2,.rate h3,.steps h3,.lead-metric>strong,.rank-views,.case-metrics dd,.metrics dd,.proof-stats dd{font-family:var(--display);font-stretch:68%;font-weight:800;line-height:.94;letter-spacing:-.005em;font-variant-numeric:tabular-nums lining-nums}
 h1,h2,.rate h3,.steps h3{text-transform:uppercase;text-wrap:balance}
 h1{font-size:clamp(46px,6.6vw,96px);line-height:.96}
 h2{font-size:clamp(36px,5.2vw,72px);max-width:14ch}
@@ -125,12 +125,12 @@ h3{font-family:var(--display);font-stretch:100%;font-weight:650;font-size:clamp(
 .steps li{padding-top:24px;border-top:2px solid var(--ink)}.steps li:first-child{border-color:var(--accent)}
 .steps h3{font-size:clamp(28px,3vw,40px)}.steps p{margin-top:14px;font-size:15px;color:var(--muted)}
 
+.case-repeat{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}.case-repeat p:not(.label){margin:10px 0 14px;max-width:46ch}
 .rate-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}
 .rate{display:grid;grid-template-columns:1fr auto;gap:28px 24px;align-items:end;padding:clamp(24px,3.4vw,44px);border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
 .rate:first-child{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .rate-what{grid-column:1/-1}.rate h3{font-size:clamp(40px,4.6vw,64px)}.rate-what>p{margin-top:14px;max-width:38ch;opacity:.78}
 .rate ul{display:grid;gap:8px;margin-top:20px;font-size:15px}.rate li{display:flex;gap:12px;align-items:baseline}.rate li::before{content:"";flex:none;width:10px;height:2px;background:currentColor;transform:translateY(-4px)}
-.rate-price span{font-size:clamp(64px,7.4vw,104px);line-height:.82}.rate-price small{font-family:var(--display);font-size:14px;font-weight:650;letter-spacing:.08em;opacity:.7}
 .rights{margin-top:32px;border-block:1px solid var(--line)}.faq{border-top:1px solid var(--line)}.faq details{border-bottom:1px solid var(--line)}.faq p{max-width:74ch;padding-bottom:28px;color:var(--muted)}.document .faq{margin-top:24px}
 .rights summary,.faq summary{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:68px;cursor:pointer;font-family:var(--display);font-weight:650;font-size:18px;list-style:none}.rights summary::-webkit-details-marker,.faq summary::-webkit-details-marker{display:none}
 .rights summary span,.faq summary span{flex:none;font-size:26px;font-weight:400;transition:transform .2s var(--ease-out)}.rights[open] summary span,.faq [open] summary span{transform:rotate(45deg)}

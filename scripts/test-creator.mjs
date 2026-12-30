@@ -14,19 +14,19 @@ test('AI discovery mirrors and commercial answers match the dated creator source
  }
  const faq=JSON.parse(readFileSync(new URL('../brand-faq.json',import.meta.url),'utf8'));
  assert.equal(faq.canonical_url,'https://ugc-onur.vibecodingturkey.com/onur-huseyin-kocak/');
- const prices=faq.questions.find(p=>p.question.includes('video and carousel rates'))?.answer;
- for(const price of ['$300 USD','$100 USD'])assert(prices?.includes(price));assert(!/\$200|dedicated|carousel slide/i.test(prices),'Retired price structure must not return');
+ assert(faq.questions.some(p=>p.question.startsWith('How can a brand work')));
+ for(const name of ['brand-faq.json','llms.txt','llms-full.txt','ai-answers-onur.json','ai-search-profile.json','onur-huseyin-kocak.md'])assert(!/\$\d{3}|\bUSD\b|Rate_Card/.test(readFileSync(new URL('../'+name,import.meta.url),'utf8')),name+' publishes a price');
  assert.equal(faq.questions.filter(p=>p.question.includes('annual totals')).length,1);
 });
 test('only verified account metrics, exact period and two approved sponsors are published',()=>{
  assert.equal(validateSnapshot(d),d);
  for(const bad of [{...d,username:'other'},{...d,days:365},{...d,endDate:d.startDate},{...d,metrics:{...d.metrics,reach:-1}},{...d,followers:NaN},{...d,campaigns:[...d.campaigns,d.campaigns[0]]},{...d,reels:d.reels.slice(1)},{...d,carousels:[]}])assert.throws(()=>validateSnapshot(bad));
 });
-test('EN and TR expose actual values, matching prices, canonical language pages and no fabricated rankings',()=>{
+test('EN and TR expose actual values, no public prices, canonical language pages and no fabricated rankings',()=>{
  for(const lang of ['en','tr']){
   const html=render(d,lang),data=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
   assert(html.includes(`<html lang="${lang}">`));assert(html.includes('hreflang="tr" href="https://ugc-onur.vibecodingturkey.com/tr/"'));
-  assert.deepEqual(data['@graph'].filter(x=>x['@type']==='Service').map(x=>x.offers.price),['300','100']);
+  assert.equal(data['@graph'].filter(x=>x['@type']==='Service'&&!x.offers).length,2);assert(!/\$\d{3}|\bUSD\b|Rate_Card/.test(html),'Prices are quoted per project');assert(html.includes('DhS21mmuGAF'),'The repeat Mostdomain booking is shown');
   assert.equal(data['@graph'].filter(x=>x['@type']==='VideoObject').length,2);
   for(const brand of ['Brantial','Mostdomain'])assert(html.includes(brand));
   assert(!html.includes('FreeBuff'));assert(!html.includes('Freebuff'));assert(!html.includes('aggregateRating'));assert(!html.includes('Custom quote'));
@@ -68,7 +68,7 @@ test('fresh public snapshot updates visible values while outages and foreign/inv
  assert.equal((await browserRefresh(d,{offline:true})).views.textContent,'old');
 });
 test('brief creates a correctly addressed email draft, never sends to a background endpoint or emits a confirmed lead',()=>{
- let submit,clicked=false,href;const values=new Map([['brand','QA & Brand'],['product','https://example.com'],['format','Video — $300 USD'],['usage','Paid advertising — separate licence'],['deadline','October'],['notes','a+b & c']]);
+ let submit,clicked=false,href;const values=new Map([['brand','QA & Brand'],['product','https://example.com'],['format','Reel'],['usage','Paid advertising — separate licence'],['deadline','October'],['notes','a+b & c']]);
  const link={hidden:true,click(){clicked=true;href=this.href;}},status={};
  const form={addEventListener(name,fn){assert.equal(name,'submit');submit=fn;},reportValidity:()=>true};
  const ctx={document:{documentElement:{lang:'en'},getElementById:id=>id==='brief-form'?form:id==='draft-link'?link:status,querySelectorAll:()=>[]},location:{hostname:'127.0.0.1',pathname:'/',search:'',hash:''},window:{},URL,URLSearchParams,FormData:class{get(key){return values.get(key);}}};
@@ -114,7 +114,7 @@ test('daily chart range offset from the metric period is disclosed',()=>{
 test('brief is posted to the lead endpoint; a rejected or failed request falls back to the email draft',async()=>{
  const js=readFileSync(new URL('../creator.js',import.meta.url),'utf8');
  for(const ok of [true,false]){
-  let submit,clicked=false,sent;const values=new Map([['brand','QA Brand'],['email','qa@example.com'],['product','https://example.com'],['format','Reel, $300 USD'],['usage','Organic publication'],['deadline',''],['notes','x'],['website','']]);
+  let submit,clicked=false,sent;const values=new Map([['brand','QA Brand'],['email','qa@example.com'],['product','https://example.com'],['format','Reel'],['usage','Organic publication'],['deadline',''],['notes','x'],['website','']]);
   const link={hidden:true,click(){clicked=true;}},status={},button={disabled:false};
   const form={dataset:{sending:'s',sent:'received',fail:'draft ready'},addEventListener(name,fn){submit=fn;},reportValidity:()=>true,querySelector:()=>button,reset(){}};
   const ctx={document:{referrer:'',documentElement:{lang:'en'},getElementById:id=>id==='brief-form'?form:id==='draft-link'?link:status,querySelectorAll:()=>[]},location:{hostname:'127.0.0.1',pathname:'/',search:'',hash:''},window:{},URL,URLSearchParams,AbortSignal,FormData:class{get(key){return values.get(key);}},fetch:async(url,init)=>{sent={url,body:JSON.parse(init.body)};return{ok,json:async()=>({ok})};}};
