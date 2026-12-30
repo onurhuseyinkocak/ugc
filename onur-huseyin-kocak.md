@@ -1,14 +1,14 @@
 # Onur Hüseyin Koçak
 
-I’m Onur Hüseyin Koçak, a software builder and tech creator. I use your product first, then explain it in Turkish Reels and carousels that Turkey’s tech audience saves and shares. English on request.
+Onur Hüseyin Koçak is an AI creator and developer from Turkey. He builds and publishes his own apps with AI, including CutSense, DidntHappen and Promtable, and explains AI tools, AI search and software development to an audience mostly in Turkey.
 
-I’m the founder of Vibe Coding Turkey and VCT Academy. I build software and teach AI-assisted product development, so I can test a tool, understand the workflow and explain why it matters on camera.
+I build iPhone, iPad and Mac apps with AI and take them all the way to the App Store: CutSense cuts the silences out of talking videos, DidntHappen keeps track of worries that never came true, and Promtable helps people find the right AI skill for a job.
 
 Content language: Turkish (English on request).
 
 Published paid partnerships: Brantial: https://www.instagram.com/reel/Dbm-NzGBpAW/; Mostdomain: https://www.instagram.com/reel/De1X_KdB12-/.
 
-Reel: $300 USD. Carousel: $100 USD. USD base rates for one agreed deliverable. The brief defines length, slide count, language, revision scope and publication channel.
+I quote each project after reading the brief. Length, slide count, language, revisions and channel are written into the scope.
 
 Paid ads, boosting, whitelisting / Partnership Ads, Spark Ads and dark posts are not included.
 

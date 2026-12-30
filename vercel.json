@@ -4,6 +4,11 @@
   "outputDirectory": ".site-output",
   "redirects": [
     {
+      "source": "/Onur_Huseyin_Kocak_UGC_Rate_Card_2026.pdf",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/services/ai-tool-ugc",
       "destination": "/ai-saas-ugc-creator/",
       "permanent": true
